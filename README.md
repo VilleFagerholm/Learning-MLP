@@ -17,6 +17,6 @@ The neural network has the following simple architecture: Input(batch, 784) -> L
 
 ## Results
 Plot of the training loss.
-<img width="572" height="454" alt="image" src="https://github.com/user-attachments/assets/1248d376-13c3-46ab-a1ec-ea8fce0352cf" />
+<img width="567" height="454" alt="image" src="https://github.com/user-attachments/assets/59ad3a75-e18a-48ac-a2fc-1582dd78b581" />
 
-Additionally 0.069 loss was obtained on the val split which seems to be good for this approach. The next major improvement would be adding a convolutional layer to help with the size of first layer's weights.
+Additionally 0.073 loss was obtained on the val split which seems to be good for this approach. The next major improvement would be adding a convolutional layer to help with the size of first layer's weights.
