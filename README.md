@@ -4,7 +4,9 @@ A learning project that focused on building a simple neural network from scratch
 This was run on Python 3.14.5
 
 ## Architecture
-The neural network has the following simple architecture: Input(batch, 784) -> LinearLayer(784, 128) -> ReLU -> LinearLayer(128, 10) -> Softmax -> Cross-entropy
+The neural network has the following simple architecture:
+
+Input(batch, 784) -> LinearLayer(784, 128) -> ReLU -> LinearLayer(128, 10) -> Softmax -> Cross-entropy
 - Uses a simple SGD for optimisation
 - 101770 parameters
 
