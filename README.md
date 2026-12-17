@@ -1,5 +1,6 @@
 ﻿# Learning-MLP
-A learning project that focused on building a simple neural network from scratch with numpy. This was used with the MNIST dataset from https://www.kaggle.com/datasets/hojjatk/mnist-dataset?resource=download
+A learning project that focused on building a simple neural network from scratch with numpy. This was used with the MNIST dataset from https://www.kaggle.com/datasets/hojjatk/mnist-dataset?resource=download.
+
 This was run on Python 3.14.5
 
 ## Architecture
